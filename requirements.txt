@@ -1,0 +1,8 @@
+pydantic
+python-dotenv
+litellm
+ddgs
+httpx
+beautifulsoup4
+streamlit
+rich
